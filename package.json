@@ -130,5 +130,10 @@
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx,json}": "prettier --write"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn": "^7.1.1"
+    }
   }
 }
